@@ -1,0 +1,23 @@
+# Local data directories (parking lot data)
+data/
+ideas/
+
+# Cache and temporary directories
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+
+# Environment and configuration
+.env
+.env*
+.config/
+
+# Python packaging & distribution
+build/
+dist/
+*.egg-info/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idea-parker"
+version = "0.1.0"
+description = "An AI-first local idea and research session parking lot CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Developer", email = "developer@example.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
+ai = [
+    "google-genai>=0.1.0",
+    "openai>=1.0.0",
+    "anthropic>=0.18.0",
+]
+
+[project.scripts]
+idea-parker = "idea_parker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["idea_parker*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
